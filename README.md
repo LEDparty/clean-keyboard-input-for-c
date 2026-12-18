@@ -27,6 +27,7 @@ int <variable> = input_int();
 float <variable> = input_float();
 
 char array[<space-reserved>];
+//"int size = input_string..." to return new size
 input_string(<array-name>, <space-reserved>);
 ```
 

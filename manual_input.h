@@ -4,10 +4,6 @@
 #define MANUAL_INPUT_H
 
 #include<stdio.h>
-//stdlib possibly for more exit conditions
-#include<stdlib.h>
-#include<string.h>
-#include<ctype.h>
 
 #define MINPUT_MAX 5000
 #define MINPUT_MIN 500
@@ -17,7 +13,7 @@ static char input_char()
     char leftover[MINPUT_MAX];
     int length = 0;
     char character;
-    char c;
+    int c;
 
 	//handle input
 	scanf("%c", &character);
@@ -45,7 +41,7 @@ static long double input_float()
     char leftover[MINPUT_MAX];
     int length = 0;
     long double fpoint;
-    char c;
+    int c;
 
 	//use %Lg to trim away the zeroes in parent function,
 	//long double is used so that any floating point can be
@@ -72,7 +68,7 @@ static int input_int()
     char leftover[MINPUT_MAX];
     int length = 0;
     int integer;
-    char c;
+    int c;
 
 	scanf("%d", &integer);
 
