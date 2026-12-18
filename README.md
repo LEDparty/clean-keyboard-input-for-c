@@ -1,4 +1,4 @@
-#Library for easy command line input
+# Library for easy command line input
 
 The C standard library's input functions are unfortunately
 annoying to deal with: you have to always make your own
@@ -51,24 +51,55 @@ unless you know what you're doing in my opinion.
 
 # Run the demo
 
-<!--
-before writing this part, CHANGE THESE INSTRUCTIONS:
+Before you commit to using this library in your C programs,
+you should run the demo and scrutinize the code to see if
+it's going to work for you. There are less than 170 lines
+of actual C code in this repository, and so far I don't see
+any reason to grow the project, so take your time to
+scrutinize what you're getting into before causing yourself
+any headaches.
+
+To run the demo, copy this into your terminal:
+
 ```
-git clone https://github.com/LEDparty/voice-timer
-cd voice-timer
-sudo install timer.sh /usr/local/bin
+git clone https://github.com/LEDparty/clean-keyboard-input-for-c
+cd clean-keyboard-input-for-c
+make
+./example
 ```
--->
+
+It's completely safe as it doesn't require sudoing, and the
+whole this easy be removed with the rm command if you don't
+like it. I'm assuming that you know how to install the C
+programming build essentials, which is necessary for the
+program to run.
 
 # Installation and usage options
 
 I decided to go the simplest and least annoying route for
-this library since it's pretty simple: the functions are
-all inside of a clear text header only library, so you
-don't need to compile an extra C file along with main, and
-if you fallow my system installation instrucitons below,
-then you can simply put ```#include<manual_input.h>``` in
-whatever C files you want.
+this library: the functions are all inside of a clear text
+header only library, so you don't need to compile an extra
+C file along with main, and if you fallow my system
+installation instrucitons below, then you can simply put
+```#include<manual_input.h>``` in whatever C files you
+want.
 
-in /usr/local/lib
+When you want to try using this library in your projects,
+after you installed the example, just run this, and you are
+home free:
 
+```
+sudo cp ~/clean-keyboard-input-for-c/manual_input.h /usr/loca/lib
+```
+
+The header file just needs to go into any directory that
+your compiler recognizes as a system location for header
+files. If you're using gcc, then this snippet of code will
+show you which ones it uses:
+
+```
+echo | gcc -E -Wp,-v -
+```
+
+Happy coding! Don't let C's memory catastrophes ruin your
+life.
