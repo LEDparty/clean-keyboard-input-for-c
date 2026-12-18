@@ -51,12 +51,15 @@ unless you know what you're doing in my opinion.
 
 # Run the demo
 
+<!--
 before writing this part, CHANGE THESE INSTRUCTIONS:
 ```
 git clone https://github.com/LEDparty/voice-timer
 cd voice-timer
 sudo install timer.sh /usr/local/bin
 ```
+-->
+
 # Installation and usage options
 
 I decided to go the simplest and least annoying route for
