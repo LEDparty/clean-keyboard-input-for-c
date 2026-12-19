@@ -70,11 +70,11 @@ make
 ./example
 ```
 
-This step doesn't require sudoing, and the whole this easy
-be removed with the rm command if you don't like it. I'm
-assuming that you know how to install the C programming
-build essentials, which is necessary for the program to
-run.
+This step doesn't require sudoing, and the whole repository
+can easily be removed with the rm command if you don't like
+it. I'm assuming that you know how to install the C
+programming build essentials, which is necessary for the
+program to run.
 
 # Installation and usage options
 
