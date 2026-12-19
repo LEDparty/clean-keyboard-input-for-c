@@ -91,7 +91,6 @@ static int input_int()
 //space reserved to only what's necessary
 static int input_string(char *string, int size)
 {
-    char leftover;
 	int c;
 	int i = 0;
 
