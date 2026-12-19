@@ -10,7 +10,6 @@
 
 static char input_char()
 {
-    char leftover[MINPUT_MAX];
     int length = 0;
     char character;
     int c;
@@ -21,24 +20,13 @@ static char input_char()
 	//run getchar() automatically as long as there are
 	//stray characters to fill it, only to throw away the
 	//input when input_char runs its course
-    while( (c = getchar() ) != EOF)
-    {
-        leftover[length++] = c;
-		//end loop when it's done consuming characters
-        if(c == '\n')
-        {
-            break;
-        }
-    }
+	while( (c = getchar() ) != '\n' && c != EOF);
 	
-    leftover[length] = '\0';
-
 	return character;
 }
 
 static long double input_float()
 {
-    char leftover[MINPUT_MAX];
     int length = 0;
     long double fpoint;
     int c;
@@ -48,41 +36,20 @@ static long double input_float()
 	//handled
 	scanf("%Lf", &fpoint);
 
-    while( (c = getchar() ) != EOF)
-    {
-        leftover[length++] = c;
-
-        if(c == '\n')
-        {
-            break;
-        }
-    }
-	
-    leftover[length] = '\0';
+	while( (c = getchar() ) != '\n' && c != EOF);
 
 	return fpoint;
 }
 
 static int input_int()
 {
-    char leftover[MINPUT_MAX];
     int length = 0;
     int integer;
     int c;
 
 	scanf("%d", &integer);
 
-    while( (c = getchar() ) != EOF)
-    {
-        leftover[length++] = c;
-
-        if(c == '\n')
-        {
-            break;
-        }
-    }
-	
-    leftover[length] = '\0';
+	while( (c = getchar() ) != '\n' && c != EOF);
 
 	return integer;
 }
