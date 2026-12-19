@@ -19,7 +19,6 @@ static void clear_buffer()
 
 static char input_char()
 {
-    int length = 0;
     char character;
 
 	//handle input
@@ -35,7 +34,6 @@ static char input_char()
 
 static long double input_float()
 {
-    int length = 0;
     long double fpoint;
 
 	//use %Lg to trim away the zeroes in parent function,
@@ -50,7 +48,6 @@ static long double input_float()
 
 static int input_int()
 {
-    int length = 0;
     int integer;
 
 	scanf("%d", &integer);

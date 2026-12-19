@@ -43,7 +43,7 @@ int main()
 
 	printf("\n\nHere's your second string:\n\n");
 
-	for(int i = 0; i < size; i++)
+	for(int i = 0; i < size2; i++)
 	{
 		printf("%c", string2[i]);
 	}

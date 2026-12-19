@@ -1,5 +1,5 @@
 compile:
-	gcc main.c -o example
+	gcc -Wall main.c -o example
 
 clean:
 	rm -f example
