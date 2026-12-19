@@ -10,7 +10,7 @@
 
 //for use inside the other functions, and if you want to
 //use it with the C standard library functions.
-void clear_buffer()
+static void clear_buffer()
 {
 	int c;
 
