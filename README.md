@@ -34,8 +34,8 @@ unless you know what you're doing in my opinion.
 
 Before you commit to using this library in your C programs,
 you should run the demo and scrutinize the code to see if
-it's going to work for you. There are less than 170 lines
-of actual C code in this repository, and so far I don't see
+it's going to work for you. There are very few lines of
+actual C code in this repository, and so far I don't see
 any reason to grow the project, so take your time to
 scrutinize what you're getting into before causing yourself
 any headaches.
