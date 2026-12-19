@@ -16,10 +16,9 @@ char array[<space-reserved>];
 input_string(<array-name>, <space-reserved>);
 ```
 
-If you use these functions in your program, **do not pair
-them with ```getchar()``` or ```scanf()```**, since they
-still introduce the same issues that these standard input
-drain functions are defending against.  
+The separate function ```clear_buffer()``` is also included
+separately if, for whatever reason, you want to use it with
+the standard library functions.
 
 For file input, the ```fgets()``` function is still the
 best possibility I know of and won't conflict with this

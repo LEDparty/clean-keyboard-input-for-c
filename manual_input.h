@@ -8,11 +8,19 @@
 #define MINPUT_MAX 5000
 #define MINPUT_MIN 500
 
+//for use inside the other functions, and if you want to
+//use it with the C standard library functions.
+void clear_buffer()
+{
+	int c;
+
+	while( (c = getchar() ) != '\n' && c != EOF);
+}
+
 static char input_char()
 {
     int length = 0;
     char character;
-    int c;
 
 	//handle input
 	scanf("%c", &character);
@@ -20,7 +28,7 @@ static char input_char()
 	//run getchar() automatically as long as there are
 	//stray characters to fill it, only to throw away the
 	//input when input_char runs its course
-	while( (c = getchar() ) != '\n' && c != EOF);
+	clear_buffer();
 	
 	return character;
 }
@@ -29,14 +37,13 @@ static long double input_float()
 {
     int length = 0;
     long double fpoint;
-    int c;
 
 	//use %Lg to trim away the zeroes in parent function,
 	//long double is used so that any floating point can be
 	//handled
 	scanf("%Lf", &fpoint);
 
-	while( (c = getchar() ) != '\n' && c != EOF);
+	clear_buffer();
 
 	return fpoint;
 }
@@ -45,11 +52,10 @@ static int input_int()
 {
     int length = 0;
     int integer;
-    int c;
 
 	scanf("%d", &integer);
 
-	while( (c = getchar() ) != '\n' && c != EOF);
+	clear_buffer();
 
 	return integer;
 }
@@ -77,7 +83,7 @@ static int input_string(char *string, int size)
 	//from stdin. getchar() consumes anything left over.
 	if (c != '\n' && c != EOF)
 	{
-		while( (c = getchar() ) != '\n' && c != EOF);
+		clear_buffer();
 	}
 	
 	//incremented so that i matches the buffer size the user
