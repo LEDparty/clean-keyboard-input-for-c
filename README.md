@@ -91,7 +91,7 @@ after you installed the example, just run this, and you are
 home free:
 
 ```
-sudo cp ~/clean-keyboard-input-for-c/manual_input.h /usr/local/lib
+sudo cp ~/clean-keyboard-input-for-c/manual_input.h /usr/local/include
 ```
 
 The header file just needs to go into any directory that
