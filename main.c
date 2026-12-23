@@ -1,6 +1,5 @@
 //demonstration page for the library
 //no license, just do whatever you want with it
-
 #include<stdio.h>
 #include<stdlib.h>
 #include"manual_input.h"
